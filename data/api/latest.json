@@ -3,19 +3,19 @@
   "index_ticker": "NTAI",
   "inception_date": "2026-07-17",
   "base_nav": 100.0,
-  "latest_date": "2026-12-10",
-  "latest_nav": 72.3216,
-  "period_return_pct": -27.68,
+  "latest_date": "2026-12-11",
+  "latest_nav": 73.5726,
+  "period_return_pct": -26.43,
   "benchmarks": {
     "SOXX": {
-      "latest": 74.0154,
-      "period_return_pct": -25.98,
-      "excess_pp": -1.69
+      "latest": 76.8958,
+      "period_return_pct": -23.1,
+      "excess_pp": -3.32
     },
     "QQQ": {
-      "latest": 90.9784,
-      "period_return_pct": -9.02,
-      "excess_pp": -18.66
+      "latest": 92.1246,
+      "period_return_pct": -7.88,
+      "excess_pp": -18.55
     }
   },
   "series": [
@@ -636,9 +636,15 @@
       "ntai": 72.3216,
       "soxx": 74.0154,
       "qqq": 90.9784
+    },
+    {
+      "date": "2026-12-11",
+      "ntai": 73.5726,
+      "soxx": 76.8958,
+      "qqq": 92.1246
     }
   ],
-  "updated_at_utc": "2026-12-10T21:33:20Z",
+  "updated_at_utc": "2026-12-11T21:32:41Z",
   "source": "https://github.com/newtype-01/newtype-ai-index",
   "disclaimer": "Research-only. Not investment advice. Weights are model targets, not actual holdings."
 }
