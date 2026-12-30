@@ -28,8 +28,8 @@
         3,
         5
       ],
-      "latest_price": 140.11,
-      "day_change_pct": -1.23
+      "latest_price": 136.67,
+      "day_change_pct": -2.46
     },
     {
       "ticker": "MU",
@@ -46,8 +46,8 @@
       "stack_layers": [
         3
       ],
-      "latest_price": 712.35,
-      "day_change_pct": -4.54
+      "latest_price": 698.22,
+      "day_change_pct": -1.98
     },
     {
       "ticker": "VRT",
@@ -64,8 +64,8 @@
       "stack_layers": [
         2
       ],
-      "latest_price": 183.45,
-      "day_change_pct": -2.2
+      "latest_price": 180.58,
+      "day_change_pct": -1.56
     },
     {
       "ticker": "CEG",
@@ -82,8 +82,8 @@
       "stack_layers": [
         1
       ],
-      "latest_price": 278.82,
-      "day_change_pct": 1.37
+      "latest_price": 270.99,
+      "day_change_pct": -2.81
     },
     {
       "ticker": "TSM",
@@ -102,8 +102,8 @@
         4,
         3
       ],
-      "latest_price": 342.59,
-      "day_change_pct": -1.56
+      "latest_price": 341.38,
+      "day_change_pct": -0.35
     },
     {
       "ticker": "MRVL",
@@ -121,8 +121,8 @@
         4,
         3
       ],
-      "latest_price": 159.62,
-      "day_change_pct": -1.41
+      "latest_price": 157.96,
+      "day_change_pct": -1.04
     },
     {
       "ticker": "NBIS",
@@ -139,8 +139,8 @@
       "stack_layers": [
         5
       ],
-      "latest_price": 91.11,
-      "day_change_pct": -2.93
+      "latest_price": 88.2,
+      "day_change_pct": -3.19
     }
   ],
   "totals": {
@@ -158,7 +158,7 @@
     "bridge_weight": 0.1
   },
   "price_snapshot": {
-    "latest_date": "2026-12-29",
-    "prev_date": "2026-12-28"
+    "latest_date": "2026-12-30",
+    "prev_date": "2026-12-29"
   }
 }
